@@ -1,0 +1,19 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large generated files (GitHub rejects files over 100 MB)
+results/*_vo_cache.pkl
+*.pkl
+results/*.mp4
+
+# Datasets live outside the repo (KITTI, iPhone recordings)
+*.r3d
+*.zip
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.vscode/
